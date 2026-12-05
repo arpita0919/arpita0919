@@ -8,7 +8,7 @@
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: C, HTML/CSS, TypeScript, JavaScript, Python, Git"/>
 
-<img src="assets/aero/footer.svg" width="100%" alt="thanks for stopping by :) · destiny can be changed only in the present (daaji)"/>
+<a href="https://github.com/arpita0919"><img src="assets/aero/footer.svg" width="100%" alt="thanks for stopping by :) · reach out at github.com/arpita0919 · made by arpita"/></a>
 
 <sub>✦ you are visitor no. ✦</sub><br/>
 <img src="https://komarev.com/ghpvc/?username=arpita0919&label=visitors&color=1fa9d8&style=for-the-badge" alt="visitor counter"/>
