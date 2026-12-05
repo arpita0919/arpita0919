@@ -1,69 +1,16 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="arpita0919.exe — hello world" width="100%"/>
+<img src="assets/aero/desktop.svg" width="100%" alt="arpita0919's desktop: a glassy terminal saying hello world, about_me.txt in Notepad, shark.exe the headphone shark, and a flip phone, on a green-hill and blue-sky wallpaper"/>
 
-<img src="assets/marquee.svg" alt="welcome to my corner of the internet" width="100%"/>
+<img src="assets/aero/explorer.svg" width="100%" alt="Computer ▸ arpita0919 ▸ Projects"/>
 
-<br/>
+<a href="https://github.com/arpita0919/Mindcache"><img src="assets/aero/project-mindcache.svg" width="24%" alt="Mindcache · HTML"/></a> <a href="https://github.com/arpita0919/star-crossed"><img src="assets/aero/project-star-crossed.svg" width="24%" alt="star-crossed · TypeScript"/></a> <a href="https://github.com/arpita0919/iwt_project"><img src="assets/aero/project-iwt_project.svg" width="24%" alt="iwt_project · HTML"/></a> <a href="https://github.com/arpita0919/SPC"><img src="assets/aero/project-spc.svg" width="24%" alt="SPC · C"/></a>
 
-<img src="assets/about.svg" alt="about_me.txt" width="100%"/>
+<img src="assets/aero/skills.svg" width="100%" alt="Installed skills: C, HTML/CSS, TypeScript, JavaScript, Python, Git"/>
 
-<br/><br/>
+<img src="assets/aero/footer.svg" width="100%" alt="thanks for stopping by :) · destiny can be changed only in the present (daaji)"/>
 
-<img src="assets/icons/folder.png" height="28"/> &nbsp;**C:\\My Documents\\Projects** &nbsp;<img src="assets/icons/folder.png" height="28"/>
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://github.com/arpita0919/Mindcache"><img src="assets/icons/helloworld.png" height="72" alt="Mindcache"/></a><br/>
-      <a href="https://github.com/arpita0919/Mindcache"><b>Mindcache</b></a><br/>
-      <sub>HTML</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/arpita0919/star-crossed"><img src="assets/icons/globe.png" height="72" alt="star-crossed"/></a><br/>
-      <a href="https://github.com/arpita0919/star-crossed"><b>star-crossed</b></a><br/>
-      <sub>TypeScript</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/arpita0919/iwt_project"><img src="assets/icons/ie.png" height="72" alt="iwt_project"/></a><br/>
-      <a href="https://github.com/arpita0919/iwt_project"><b>iwt_project</b></a><br/>
-      <sub>IWT practicals · HTML</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/arpita0919/SPC"><img src="assets/icons/calculator.png" height="60" alt="SPC"/></a><br/>
-      <a href="https://github.com/arpita0919/SPC"><b>SPC</b></a><br/>
-      <sub>SPC practicals · C</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="assets/stack.svg" alt="Add/Remove Programs — tech stack" width="100%"/>
-
-<br/><br/>
-
-<img src="assets/sysprops.svg" alt="System Properties" width="100%"/>
-
-<br/><br/>
-
-<img src="assets/icons/heartmenu.png" height="150" alt="What would you edit about your heart?"/>
-&nbsp;&nbsp;
-<img src="assets/icons/notepad_quote.png" height="150" alt="destiny can be changed only in the present — daaji"/>
-&nbsp;&nbsp;
-<img src="assets/icons/cassette.png" height="90" alt="cassette"/>
-
-<br/><br/>
-
-<img src="assets/dialog.svg" alt="thanks for stopping by :)" width="420"/>
-
-<br/><br/>
-
-<img src="assets/buttons.svg" alt="best viewed in IE 6.0 · made with notepad · no internet? play dino" height="31"/>
-
-<br/>
-
-<sub><img src="assets/icons/cursor.png" height="14"/> you are visitor no.</sub><br/>
-<img src="https://komarev.com/ghpvc/?username=arpita0919&label=HITS&color=000080&style=flat-square" alt="visitor counter"/>
+<sub>✦ you are visitor no. ✦</sub><br/>
+<img src="https://komarev.com/ghpvc/?username=arpita0919&label=visitors&color=1fa9d8&style=for-the-badge" alt="visitor counter"/>
 
 </div>
