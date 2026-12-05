@@ -43,12 +43,7 @@
 
 <br/><br/>
 
-<img src="assets/icons/monitor.png" height="28"/> &nbsp;**System Properties** &nbsp;<img src="assets/icons/monitor.png" height="28"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=arpita0919&show_icons=true&hide_border=false&bg_color=c0c0c0&title_color=000080&text_color=000000&icon_color=000080&border_color=808080&border_radius=0&hide_rank=true" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpita0919&layout=compact&bg_color=c0c0c0&title_color=000080&text_color=000000&border_color=808080&border_radius=0" alt="Top languages" height="165"/>
+<img src="assets/sysprops.svg" alt="System Properties" width="100%"/>
 
 <br/><br/>
 
