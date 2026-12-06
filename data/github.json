@@ -1,0 +1,133 @@
+{
+  "commits": {
+    "Mindcache": [
+      {
+        "date": "2026-12-03T05:23:43Z",
+        "message": "Add book front cover images",
+        "sha": "a71be22"
+      },
+      {
+        "date": "2026-12-03T05:00:55Z",
+        "message": "Initial commit",
+        "sha": "f723d25"
+      }
+    ],
+    "SPC": [
+      {
+        "date": "2026-12-03T04:30:50Z",
+        "message": "Add practicals as separate files",
+        "sha": "c9b20aa"
+      },
+      {
+        "date": "2026-12-03T04:17:30Z",
+        "message": "Add SPC practical file",
+        "sha": "21e7ded"
+      }
+    ],
+    "albumfinderitune-project": [
+      {
+        "date": "2026-12-06T17:43:09Z",
+        "message": "Add dark mode with theme toggle and blurred cover backdrop",
+        "sha": "bb6d861"
+      },
+      {
+        "date": "2026-12-06T17:43:09Z",
+        "message": "Ignore Vercel project link directory",
+        "sha": "14fe3c0"
+      },
+      {
+        "date": "2026-12-06T17:43:09Z",
+        "message": "Build 3D Album Finder with iTunes search and disc-dive transition",
+        "sha": "5466c40"
+      }
+    ],
+    "iwt_project": [
+      {
+        "date": "2026-12-03T04:30:54Z",
+        "message": "Add practicals as separate files",
+        "sha": "82ab034"
+      },
+      {
+        "date": "2026-12-03T04:17:41Z",
+        "message": "Add IWT practical file",
+        "sha": "08b4b11"
+      }
+    ],
+    "star-crossed": [
+      {
+        "date": "2026-12-01T07:54:44Z",
+        "message": "Star Crossed submission",
+        "sha": "66b1209"
+      }
+    ]
+  },
+  "repos": [
+    {
+      "created_at": "2026-12-06T16:31:35Z",
+      "description": "",
+      "homepage": "https://album-finder-wine.vercel.app",
+      "html_url": "https://github.com/arpita0919/albumfinderitune-project",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "name": "albumfinderitune-project",
+      "pushed_at": "2026-12-06T17:43:14Z"
+    },
+    {
+      "created_at": "2026-12-03T04:17:42Z",
+      "description": "IWT practicals",
+      "homepage": "",
+      "html_url": "https://github.com/arpita0919/iwt_project",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "CSS"
+      ],
+      "name": "iwt_project",
+      "pushed_at": "2026-12-03T04:30:56Z"
+    },
+    {
+      "created_at": "2026-12-03T04:59:53Z",
+      "description": "",
+      "homepage": "https://mindcache-website-iota.vercel.app",
+      "html_url": "https://github.com/arpita0919/Mindcache",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "CSS"
+      ],
+      "name": "Mindcache",
+      "pushed_at": "2026-12-03T05:23:56Z"
+    },
+    {
+      "created_at": "2026-12-03T04:17:31Z",
+      "description": "SPC practicals",
+      "homepage": "",
+      "html_url": "https://github.com/arpita0919/SPC",
+      "language": "C",
+      "languages": [
+        "C"
+      ],
+      "name": "SPC",
+      "pushed_at": "2026-12-03T04:30:52Z"
+    },
+    {
+      "created_at": "2026-12-01T07:44:58Z",
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/arpita0919/star-crossed",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "name": "star-crossed",
+      "pushed_at": "2026-12-01T07:57:14Z"
+    }
+  ],
+  "username": "arpita0919"
+}

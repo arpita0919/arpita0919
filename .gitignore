@@ -3,3 +3,5 @@ _preview.html
 .DS_Store
 # original element sheets (icons are cut out into assets/icons)
 *.jpeg
+.venv/
+__pycache__/

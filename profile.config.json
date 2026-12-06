@@ -1,0 +1,65 @@
+{
+  "username": "arpita0919",
+  "exclude_repos": ["starcrossssed"],
+  "coursework": ["iwt_project", "SPC"],
+  "featured_count": 3,
+  "pinned": [],
+  "repos": {
+    "albumfinderitune-project": {
+      "name": "Album Finder",
+      "desc": "3D disc archive · iTunes search",
+      "tech": "React · Three.js",
+      "colors": ["#8ff0ff", "#0f8fc4"]
+    },
+    "star-crossed": {
+      "name": "star-crossed",
+      "desc": "2-player constellation game",
+      "tech": "Next.js · Socket.io",
+      "colors": ["#b9a6ff", "#6a4bd8"],
+      "live": "https://starcrossssed.vercel.app"
+    },
+    "Mindcache": {
+      "name": "Mind Cache",
+      "desc": "digital library for CSE students",
+      "tech": "HTML · CSS",
+      "colors": ["#ffb36b", "#e8650c"]
+    },
+    "iwt_project": {
+      "name": "iwt_project",
+      "desc": "IWT practicals",
+      "tech": "HTML · CSS",
+      "colors": ["#ffb36b", "#e8650c"]
+    },
+    "SPC": {
+      "name": "SPC",
+      "desc": "SPC practicals in C",
+      "tech": "C",
+      "colors": ["#9fb7ff", "#2e4fc9"]
+    }
+  },
+  "activity": {
+    "count": 6,
+    "coursework_max": 1,
+    "skip_patterns": ["^initial commit$", "^ignore ", "^merge ", "^update readme"]
+  },
+  "bio": [
+    "hi, i'm arpita :)",
+    "─────────────────────────────────",
+    "status ..... student & dev-in-progress",
+    "building ... 3D web toys & tiny games",
+    "stack ...... React, Next.js, Three.js",
+    "mascot ..... shark.exe (w/ headphones)",
+    "motto ...... destiny can be changed",
+    "             only in the present",
+    "",
+    "★ peek at my projects below ★"
+  ],
+  "skills": [
+    ["3D", "React + Three.js — Album Finder's disc shelf", "#8ff0ff", "#0f8fc4", 0.7],
+    ["N", "Next.js + Socket.io — real-time game rooms", "#8a9bb0", "#1d2836", 0.6],
+    ["TS", "TypeScript — star-crossed, fully typed", "#8fd0ff", "#1e6fd0", 0.6],
+    ["JS", "JavaScript — making pages do things", "#fff07a", "#d9a400", 0.7],
+    ["</>", "HTML / CSS — Mind Cache & practicals", "#ffb37a", "#e3561c", 0.8],
+    ["C", "C — SPC practicals, pointers & patience", "#9fb7ff", "#2e4fc9", 0.55]
+  ]
+}
