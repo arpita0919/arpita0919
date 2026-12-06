@@ -1,0 +1,35 @@
+# Daily refresh of the profile README: fetch latest public repos/commits, regenerate
+# assets/aero/*.svg + README.md, commit only if something changed, push to main.
+# All logic lives in scripts/update.sh (see CLAUDE.md); this file just schedules it.
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily 03:17 UTC (08:47 IST); off the hour to dodge Actions congestion
+  workflow_dispatch: {}     # "Run workflow" button for manual refreshes
+
+permissions:
+  contents: write           # push the regenerated files with the built-in GITHUB_TOKEN
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch, render, commit, push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # higher API rate limit; data read is public
+          PYTHON: python3
+        run: scripts/update.sh

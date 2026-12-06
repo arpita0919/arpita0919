@@ -39,6 +39,16 @@ NO_FETCH=1 scripts/update.sh      # re-render from committed data/github.json
 - python.org Pythons on macOS often lack a CA bundle; `fetch_github.py` falls back to `curl`
   automatically on SSL errors.
 
+### Schedule: GitHub Actions
+
+`.github/workflows/refresh-profile.yml` runs `scripts/update.sh` daily at 03:17 UTC and on
+demand (Actions tab → Refresh profile → Run workflow). It pushes with the built-in
+`GITHUB_TOKEN` (`contents: write`); pushes made with that token don't trigger workflows, so
+there is no loop. A run with nothing new ends with "profile already up to date" and no commit.
+GitHub disables scheduled workflows after 60 days without repository activity; if the profile
+goes quiet that long, re-enable it from the Actions tab. Editing a file under
+`.github/workflows/` and pushing it requires a token with the `workflow` scope.
+
 ### What updates on its own vs. needs a config edit
 
 - **Automatic:** which repos are featured (3 most recently pushed, after `pinned`), the
