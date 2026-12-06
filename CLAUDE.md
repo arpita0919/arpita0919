@@ -36,6 +36,10 @@ NO_FETCH=1 scripts/update.sh      # re-render from committed data/github.json
 - Why no-op runs stay no-op: fetch output has no timestamps and sorted keys; render is
   deterministic (seeded bubbles); the profile repo itself and `exclude_repos` are never
   fetched, so this repo's own pushes can't feed back into the next run.
+- Embedded icons come from `assets/icons/derived/<name>-<height>.png`, encoded once and
+  committed. Never delete or re-encode them casually: PNG/quantize bytes differ between macOS
+  and Linux, and re-encoding makes local and Actions renders flip-flop. A new size is created
+  on first use and committed by `update.sh`.
 - python.org Pythons on macOS often lack a CA bundle; `fetch_github.py` falls back to `curl`
   automatically on SSL errors.
 

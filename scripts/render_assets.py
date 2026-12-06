@@ -108,15 +108,26 @@ MONO = "Consolas, Menlo, 'Courier New', monospace"
 HAND = "'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive"
 
 
+DERIVED = os.path.join(ICONS, "derived")
+
+
 def data_uri(name, max_h):
-    im = Image.open(os.path.join(ICONS, name + ".png"))
-    if im.height > max_h:
-        im = im.resize((round(im.width * max_h / im.height), max_h), Image.LANCZOS)
-    if name.startswith("folder"):
-        im = im.convert("RGBA").quantize(48, method=Image.Quantize.FASTOCTREE)
-    buf = io.BytesIO()
-    im.save(buf, "PNG", optimize=True)
-    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode(), im.size
+    """Embed a resized icon. Each size is encoded once and committed to assets/icons/derived/:
+    PNG/quantize bytes differ between macOS and Linux builds, so re-encoding on every run would
+    make local and GitHub Actions renders overwrite each other forever."""
+    cached = os.path.join(DERIVED, f"{name}-{max_h}.png")
+    if not os.path.exists(cached):
+        im = Image.open(os.path.join(ICONS, name + ".png"))
+        if im.height > max_h:
+            im = im.resize((round(im.width * max_h / im.height), max_h), Image.LANCZOS)
+        if name.startswith("folder"):
+            im = im.convert("RGBA").quantize(48, method=Image.Quantize.FASTOCTREE)
+        os.makedirs(DERIVED, exist_ok=True)
+        im.save(cached, "PNG", optimize=True)
+    with open(cached, "rb") as f:
+        raw = f.read()
+    size = Image.open(io.BytesIO(raw)).size
+    return "data:image/png;base64," + base64.b64encode(raw).decode(), size
 
 
 def esc(s):

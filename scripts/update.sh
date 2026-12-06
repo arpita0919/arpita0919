@@ -35,7 +35,7 @@ fi
 .venv/bin/python scripts/render_assets.py
 
 # 4. commit only generated outputs, only when they changed
-git add -A README.md assets/aero data/github.json
+git add -A README.md assets/aero assets/icons/derived data/github.json
 if git diff --cached --quiet; then
   echo "profile already up to date; nothing to commit"
   exit 0
