@@ -1,7 +1,7 @@
 {
   "username": "arpita0919",
   "exclude_repos": ["starcrossssed"],
-  "coursework": ["iwt_project", "SPC"],
+  "coursework": ["iwt_project", "SPC", "FCS"],
   "featured_count": 3,
   "pinned": [],
   "repos": {
@@ -35,6 +35,12 @@
       "desc": "SPC practicals in C",
       "tech": "C",
       "colors": ["#9fb7ff", "#2e4fc9"]
+    },
+    "FCS": {
+      "name": "FCS",
+      "desc": "FCS practicals",
+      "tech": "Linux · AWS",
+      "colors": ["#9ff0b0", "#1f9e4a"]
     }
   },
   "activity": {

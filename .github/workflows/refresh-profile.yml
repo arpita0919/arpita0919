@@ -1,11 +1,11 @@
-# Daily refresh of the profile README: fetch latest public repos/commits, regenerate
+# Hourly refresh of the profile README: fetch latest public repos/commits, regenerate
 # assets/aero/*.svg + README.md, commit only if something changed, push to main.
 # All logic lives in scripts/update.sh (see CLAUDE.md); this file just schedules it.
 name: Refresh profile
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # daily 03:17 UTC (08:47 IST); off the hour to dodge Actions congestion
+    - cron: "17 * * * *"   # every hour at :17; off the hour to dodge Actions congestion. No-op runs make no commit.
   workflow_dispatch: {}     # "Run workflow" button for manual refreshes
 
 permissions:

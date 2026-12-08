@@ -45,7 +45,7 @@ NO_FETCH=1 scripts/update.sh      # re-render from committed data/github.json
 
 ### Schedule: GitHub Actions
 
-`.github/workflows/refresh-profile.yml` runs `scripts/update.sh` daily at 03:17 UTC and on
+`.github/workflows/refresh-profile.yml` runs `scripts/update.sh` every hour at :17 and on
 demand (Actions tab → Refresh profile → Run workflow). It pushes with the built-in
 `GITHUB_TOKEN` (`contents: write`); pushes made with that token don't trigger workflows, so
 there is no loop. A run with nothing new ends with "profile already up to date" and no commit.
