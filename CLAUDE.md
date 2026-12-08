@@ -60,7 +60,8 @@ goes quiet that long, re-enable it from the Actions tab. Editing a file under
   repos (name = repo name, desc = GitHub description or "fresh new project", tech = top 2
   languages, colours by primary language).
 - **Needs `profile.config.json`:** nicer display names/descriptions/tech for new repos,
-  `coursework` membership, `exclude_repos` (duplicates/forks you don't want shown), `pinned`,
+  `coursework` membership, `hidden` (repos that get no tile anywhere but can still appear in
+  activity; currently iwt_project and FCS), `exclude_repos` (duplicates/forks you don't want shown), `pinned`,
   bio, skills. Skill bar levels are hand-picked, not measured.
 - Hard-coded personal strings live in `render_assets.py`: `arpita0919.exe` titles, the terminal
   `whoami` line, balloon text, footer copy ("thanks for stopping by", "made by arpita ♡").

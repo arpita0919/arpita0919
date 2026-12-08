@@ -50,8 +50,10 @@ def meta(r):
 _excluded = set(CFG.get("exclude_repos", [])) | {USER}
 _repos = [r for r in GH["repos"] if r["name"] not in _excluded]
 _course_names = CFG.get("coursework", [])
-COURSE = [meta(r) for n in _course_names for r in _repos if r["name"] == n]
-_others = sorted((meta(r) for r in _repos if r["name"] not in _course_names), key=lambda m: m["pushed"], reverse=True)
+_hidden = set(CFG.get("hidden", []))  # no tile anywhere, but still allowed in the activity list
+COURSE = [meta(r) for n in _course_names for r in _repos if r["name"] == n and n not in _hidden]
+_others = sorted((meta(r) for r in _repos if r["name"] not in _course_names and r["name"] not in _hidden),
+                 key=lambda m: m["pushed"], reverse=True)
 _pinned = [m for n in CFG.get("pinned", []) for m in _others if m["repo"] == n]
 FEATURED = (_pinned + [m for m in _others if m not in _pinned])[:CFG.get("featured_count", 3)]
 NAMES = {m["repo"]: m["name"] for m in [meta(r) for r in _repos]}

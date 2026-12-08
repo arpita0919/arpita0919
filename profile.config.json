@@ -2,6 +2,7 @@
   "username": "arpita0919",
   "exclude_repos": ["starcrossssed"],
   "coursework": ["iwt_project", "SPC", "FCS"],
+  "hidden": ["iwt_project", "FCS"],
   "featured_count": 3,
   "pinned": [],
   "repos": {

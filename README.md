@@ -8,7 +8,7 @@
 
 <a href="https://github.com/arpita0919/albumfinderitune-project"><img src="assets/aero/project-albumfinderitune-project.svg" width="32%" alt="Album Finder · 3D disc archive · iTunes search · React · Three.js"/></a> <a href="https://github.com/arpita0919/Mindcache"><img src="assets/aero/project-mindcache.svg" width="32%" alt="Mind Cache · digital library for CSE students · HTML · CSS"/></a> <a href="https://github.com/arpita0919/star-crossed"><img src="assets/aero/project-star-crossed.svg" width="32%" alt="star-crossed · 2-player constellation game · Next.js · Socket.io"/></a>
 
-<a href="https://github.com/arpita0919/iwt_project"><img src="assets/aero/course-iwt-project.svg" width="48%" alt="iwt_project · IWT practicals · HTML · CSS"/></a> <a href="https://github.com/arpita0919/SPC"><img src="assets/aero/course-spc.svg" width="48%" alt="SPC · SPC practicals in C · C"/></a> <a href="https://github.com/arpita0919/FCS"><img src="assets/aero/course-fcs.svg" width="48%" alt="FCS · FCS practicals · Linux · AWS"/></a>
+<a href="https://github.com/arpita0919/SPC"><img src="assets/aero/course-spc.svg" width="48%" alt="SPC · SPC practicals in C · C"/></a>
 
 <sub>▶ **live demos:** [Album Finder](https://album-finder-wine.vercel.app) · [Mind Cache](https://mindcache-website-iota.vercel.app) · [star-crossed](https://starcrossssed.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
