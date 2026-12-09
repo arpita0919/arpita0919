@@ -6,7 +6,7 @@
 
 <img src="assets/aero/explorer.svg" width="100%" alt="Computer ▸ arpita0919 ▸ Projects"/>
 
-<a href="https://github.com/arpita0919/Arpista"><img src="assets/aero/project-arpista.svg" width="32%" alt="Arpista · fresh new project · CSS · HTML"/></a> <a href="https://github.com/arpita0919/albumfinderitune-project"><img src="assets/aero/project-albumfinderitune-project.svg" width="32%" alt="Album Finder · 3D disc archive · iTunes search · React · Three.js"/></a> <a href="https://github.com/arpita0919/Mindcache"><img src="assets/aero/project-mindcache.svg" width="32%" alt="Mind Cache · digital library for CSE students · HTML · CSS"/></a>
+<a href="https://github.com/arpita0919/Arpista"><img src="assets/aero/project-arpista.svg" width="32%" alt="Arpista · fresh new project · CSS · JavaScript"/></a> <a href="https://github.com/arpita0919/albumfinderitune-project"><img src="assets/aero/project-albumfinderitune-project.svg" width="32%" alt="Album Finder · 3D disc archive · iTunes search · React · Three.js"/></a> <a href="https://github.com/arpita0919/Mindcache"><img src="assets/aero/project-mindcache.svg" width="32%" alt="Mind Cache · digital library for CSE students · HTML · CSS"/></a>
 
 <a href="https://github.com/arpita0919/SPC"><img src="assets/aero/course-spc.svg" width="48%" alt="SPC · SPC practicals in C · C"/></a>
 
