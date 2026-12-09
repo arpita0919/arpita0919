@@ -12,7 +12,7 @@
 
 <sub>▶ **live demos:** [Album Finder](https://album-finder-wine.vercel.app) · [Mind Cache](https://mindcache-website-iota.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 8 Arpista: Build Arpista coffee house site; Dec 8 FCS: Add front page and index to experiment 1; Dec 8 iwt_project: Add IWT practical file; Dec 7 Album Finder: Share an animated album-cover backdrop across shelf and relea…; Dec 6 Album Finder: Add dark mode with theme toggle and blurred cover backdrop; Dec 6 Album Finder: Build 3D Album Finder with iTunes search and disc-dive transi…"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 9 Arpista: Add Seasonal Cups orbit showcase component; Dec 8 Arpista: Build Arpista coffee house site; Dec 8 FCS: Add front page and index to experiment 1; Dec 8 iwt_project: Add IWT practical file; Dec 7 Album Finder: Share an animated album-cover backdrop across shelf and relea…; Dec 6 Album Finder: Add dark mode with theme toggle and blurred cover backdrop"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js + Socket.io, TypeScript, JavaScript, HTML / CSS, C"/>
 
