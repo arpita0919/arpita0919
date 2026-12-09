@@ -4,8 +4,15 @@
   "coursework": ["iwt_project", "SPC", "FCS"],
   "hidden": ["iwt_project", "FCS"],
   "featured_count": 3,
-  "pinned": [],
+  "pinned": ["vibe-sync"],
   "repos": {
+    "vibe-sync": {
+      "name": "Vibe Sync",
+      "desc": "VS Code themes from album art",
+      "tech": "TypeScript · VS Code",
+      "colors": ["#9dffb8", "#1db954"],
+      "live": "https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync"
+    },
     "albumfinderitune-project": {
       "name": "Album Finder",
       "desc": "3D disc archive · iTunes search",

@@ -6,13 +6,13 @@
 
 <img src="assets/aero/explorer.svg" width="100%" alt="Computer ▸ arpita0919 ▸ Projects"/>
 
-<a href="https://github.com/arpita0919/Arpista"><img src="assets/aero/project-arpista.svg" width="32%" alt="Arpista · fresh new project · CSS · JavaScript"/></a> <a href="https://github.com/arpita0919/albumfinderitune-project"><img src="assets/aero/project-albumfinderitune-project.svg" width="32%" alt="Album Finder · 3D disc archive · iTunes search · React · Three.js"/></a> <a href="https://github.com/arpita0919/Mindcache"><img src="assets/aero/project-mindcache.svg" width="32%" alt="Mind Cache · digital library for CSE students · HTML · CSS"/></a>
+<a href="https://github.com/arpita0919/vibe-sync"><img src="assets/aero/project-vibe-sync.svg" width="32%" alt="Vibe Sync · VS Code themes from album art · TypeScript · VS Code"/></a> <a href="https://github.com/arpita0919/Arpista"><img src="assets/aero/project-arpista.svg" width="32%" alt="Arpista · fresh new project · CSS · JavaScript"/></a> <a href="https://github.com/arpita0919/albumfinderitune-project"><img src="assets/aero/project-albumfinderitune-project.svg" width="32%" alt="Album Finder · 3D disc archive · iTunes search · React · Three.js"/></a>
 
 <a href="https://github.com/arpita0919/SPC"><img src="assets/aero/course-spc.svg" width="48%" alt="SPC · SPC practicals in C · C"/></a>
 
-<sub>▶ **live demos:** [Album Finder](https://album-finder-wine.vercel.app) · [Mind Cache](https://mindcache-website-iota.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
+<sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Album Finder](https://album-finder-wine.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 9 Arpista: Add Seasonal Cups orbit showcase component; Dec 8 Arpista: Build Arpista coffee house site; Dec 8 FCS: Add front page and index to experiment 1; Dec 8 iwt_project: Add IWT practical file; Dec 7 Album Finder: Share an animated album-cover backdrop across shelf and relea…; Dec 6 Album Finder: Add dark mode with theme toggle and blurred cover backdrop"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 9 Vibe Sync: Prepare v0.1.0 release; Dec 9 Vibe Sync: Add on/off toggle and auto reset; Dec 9 Vibe Sync: Vibe Sync: album art themes; Dec 9 Arpista: Add Seasonal Cups orbit showcase component; Dec 8 Arpista: Build Arpista coffee house site; Dec 8 FCS: Add front page and index to experiment 1"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js + Socket.io, TypeScript, JavaScript, HTML / CSS, C"/>
 
