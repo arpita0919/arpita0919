@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Album Finder](https://album-finder-wine.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 9 Vibe Sync: Set marketplace publisher and repository URL; Dec 9 Vibe Sync: Prepare v0.1.0 release; Dec 9 Vibe Sync: Add on/off toggle and auto reset; Dec 9 Vibe Sync: Vibe Sync: album art themes; Dec 9 Arpista: Add Seasonal Cups orbit showcase component; Dec 8 Arpista: Build Arpista coffee house site"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 10 Vibe Sync: v0.1.1: fix colour reset; Dec 10 Vibe Sync: v0.1.1: fix reset; Dec 9 Vibe Sync: Set marketplace publisher and repository URL; Dec 9 Vibe Sync: Prepare v0.1.0 release; Dec 9 Vibe Sync: Add on/off toggle and auto reset; Dec 9 Vibe Sync: Vibe Sync: album art themes"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js + Socket.io, TypeScript, JavaScript, HTML / CSS, C"/>
 
