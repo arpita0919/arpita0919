@@ -4,8 +4,20 @@
   "coursework": ["iwt_project", "SPC", "FCS"],
   "hidden": ["iwt_project", "FCS", "SPC"],
   "featured_count": 3,
-  "pinned": ["vibe-sync"],
+  "pinned": ["attendancecalculator", "vibe-sync"],
   "repos": {
+    "attendancecalculator": {
+      "name": "Aero Attendance",
+      "desc": "attendance & bunk planner",
+      "tech": "Next.js · Tailwind",
+      "colors": ["#9fe0ff", "#1683d8"]
+    },
+    "Arpista": {
+      "name": "Arpista",
+      "desc": "coffee roastery marketing site",
+      "tech": "Vite · Lenis",
+      "colors": ["#f0cfa8", "#8a5a2b"]
+    },
     "vibe-sync": {
       "name": "Vibe Sync",
       "desc": "VS Code themes from album art",

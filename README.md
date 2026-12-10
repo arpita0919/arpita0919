@@ -6,11 +6,11 @@
 
 <img src="assets/aero/explorer.svg" width="100%" alt="Computer ▸ arpita0919 ▸ Projects"/>
 
-<a href="https://github.com/arpita0919/vibe-sync"><img src="assets/aero/project-vibe-sync.svg" width="32%" alt="Vibe Sync · VS Code themes from album art · TypeScript · VS Code"/></a> <a href="https://github.com/arpita0919/attendancecalculator"><img src="assets/aero/project-attendancecalculator.svg" width="32%" alt="attendancecalculator · fresh new project · TypeScript · CSS"/></a> <a href="https://github.com/arpita0919/Arpista"><img src="assets/aero/project-arpista.svg" width="32%" alt="Arpista · fresh new project · CSS · JavaScript"/></a>
+<a href="https://github.com/arpita0919/attendancecalculator"><img src="assets/aero/project-attendancecalculator.svg" width="32%" alt="Aero Attendance · attendance & bunk planner · Next.js · Tailwind"/></a> <a href="https://github.com/arpita0919/vibe-sync"><img src="assets/aero/project-vibe-sync.svg" width="32%" alt="Vibe Sync · VS Code themes from album art · TypeScript · VS Code"/></a> <a href="https://github.com/arpita0919/Arpista"><img src="assets/aero/project-arpista.svg" width="32%" alt="Arpista · coffee roastery marketing site · Vite · Lenis"/></a>
 
-<sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [attendancecalculator](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
+<sub>▶ **live demos:** [Aero Attendance](https://attendancecalculator-six.vercel.app) · [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 10 attendancecalculator: Attendance Planner: Next.js app with Frutiger Aero UI; Dec 10 Vibe Sync: v0.1.1: fix colour reset; Dec 10 Vibe Sync: v0.1.1: fix reset; Dec 9 Vibe Sync: Set marketplace publisher and repository URL; Dec 9 Vibe Sync: Prepare v0.1.0 release; Dec 9 Vibe Sync: Add on/off toggle and auto reset"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 10 Aero Attendance: Attendance Planner: Next.js app with Frutiger Aero UI; Dec 10 Vibe Sync: v0.1.1: fix colour reset; Dec 10 Vibe Sync: v0.1.1: fix reset; Dec 9 Vibe Sync: Set marketplace publisher and repository URL; Dec 9 Vibe Sync: Prepare v0.1.0 release; Dec 9 Vibe Sync: Add on/off toggle and auto reset"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js + Socket.io, TypeScript, JavaScript, HTML / CSS, C"/>
 
