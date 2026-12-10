@@ -141,7 +141,8 @@ green bar at `level` (0–1), staggered grow + shine. Config row: `[abbr, label,
 840×330 panel, whole image links to the GitHub profile. Aero dialog at (40,46) 330×196 with info
 orb, "thanks for stopping by :)" and a glowing OK button; cat stays visible on the right; two
 blue glossy pills at y272: "✉ reach out · github.com/arpita0919" and "made by arpita ♡". Below
-the image: visitor counter (komarev, colour `1fa9d8`). No sticky note, no context menu,
+the image: one line of social pills (`social-<slug>.svg`, from `socials` in the config: `slug`,
+`badge`, `text`, `url`, `colors`; each pill is its own `<a>` because images can't hold links), then the visitor counter (komarev, colour `1fa9d8`). No sticky note, no context menu,
 no multi-colour badge row (all removed at the owner's request).
 
 ## Previewing locally

@@ -63,6 +63,15 @@
       "colors": ["#9ff0b0", "#1f9e4a"]
     }
   },
+  "socials": [
+    {
+      "slug": "linkedin",
+      "badge": "in",
+      "text": "connect on LinkedIn",
+      "url": "https://www.linkedin.com/in/arpita-undefined-7764a7455",
+      "colors": ["#7fc4ff", "#0a66c2"]
+    }
+  ],
   "activity": {
     "count": 6,
     "coursework_max": 1,

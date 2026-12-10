@@ -16,6 +16,8 @@
 
 <a href="https://github.com/arpita0919"><img src="assets/aero/footer.svg" width="100%" alt="thanks for stopping by :) · reach out at github.com/arpita0919 · made by arpita"/></a>
 
+<a href="https://www.linkedin.com/in/arpita-undefined-7764a7455"><img src="assets/aero/social-linkedin.svg" alt="connect on LinkedIn"/></a>
+
 <sub>✦ you are visitor no. ✦</sub><br/>
 <img src="https://komarev.com/ghpvc/?username=arpita0919&label=visitors&color=1fa9d8&style=for-the-badge" alt="visitor counter"/>
 

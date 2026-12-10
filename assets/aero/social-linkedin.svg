@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238" height="54" viewBox="0 0 238 54"><style>.bub{animation:float 7s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-28px)}}.aur{animation:aur 9s ease-in-out infinite alternate}@keyframes aur{from{opacity:.55}to{opacity:1}}</style><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0646b8"/><stop offset=".42" stop-color="#2585ee"/>
+  <stop offset=".78" stop-color="#86ccff"/><stop offset="1" stop-color="#d9f2ff"/></linearGradient>
+<linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#a6e651"/><stop offset="1" stop-color="#3b9a1a"/></linearGradient>
+<linearGradient id="hillF" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#79d532"/><stop offset=".5" stop-color="#3d9c16"/><stop offset="1" stop-color="#1d6408"/></linearGradient>
+<radialGradient id="hillShine" cx=".35" cy=".05" r=".7">
+  <stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#e9fbff" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#bfe9ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="aur1" x1="0" y1="1" x2="1" y2="0">
+  <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".35" stop-color="#5ff4ff" stop-opacity=".9"/>
+  <stop offset=".6" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".8" stop-color="#9bffcf" stop-opacity=".6"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="aur2" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".3" stop-color="#ff9bf2" stop-opacity=".55"/>
+  <stop offset=".55" stop-color="#9ef7ff" stop-opacity=".9"/><stop offset=".8" stop-color="#fff6a8" stop-opacity=".5"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<radialGradient id="bubble" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".72" stop-color="#c8f6ff" stop-opacity=".1"/>
+  <stop offset=".93" stop-color="#eafcff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></radialGradient>
+<linearGradient id="iris" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ff8fe8"/><stop offset=".35" stop-color="#8ff4ff"/>
+  <stop offset=".7" stop-color="#fff59a"/><stop offset="1" stop-color="#9dffb8"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".62"/><stop offset=".1" stop-color="#eaf6ff" stop-opacity=".38"/>
+  <stop offset=".5" stop-color="#b9e2ff" stop-opacity=".26"/><stop offset="1" stop-color="#ffffff" stop-opacity=".4"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="btnBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#f4f9ff"/><stop offset=".45" stop-color="#cfe0f3"/><stop offset=".5" stop-color="#a9c4e2"/><stop offset="1" stop-color="#cde4fb"/></linearGradient>
+<linearGradient id="btnRed" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#f8b6a4"/><stop offset=".45" stop-color="#e2654a"/><stop offset=".5" stop-color="#c7351a"/><stop offset="1" stop-color="#f08a52"/></linearGradient>
+<linearGradient id="pbGreen" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#d4ffb0"/><stop offset=".45" stop-color="#5fdc3e"/><stop offset=".5" stop-color="#1fae16"/><stop offset="1" stop-color="#6fe64e"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="aquaBack" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6fe0ff"/><stop offset="1" stop-color="#0d86bf"/></linearGradient>
+<linearGradient id="aquaFront" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#d4f8ff" stop-opacity=".96"/><stop offset=".4" stop-color="#5ad3f6" stop-opacity=".92"/>
+  <stop offset="1" stop-color="#0c95cc" stop-opacity=".95"/></linearGradient>
+<radialGradient id="ocean" cx=".38" cy=".32" r=".75">
+  <stop offset="0" stop-color="#b6ecff"/><stop offset=".45" stop-color="#2f8fe6"/><stop offset="1" stop-color="#0a3c96"/></radialGradient>
+<linearGradient id="eBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#9fe2ff"/><stop offset=".5" stop-color="#1f7be6"/><stop offset="1" stop-color="#0a3a9a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff3a6"/><stop offset=".5" stop-color="#f5b70f"/><stop offset="1" stop-color="#b87300"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#d4dbe3"/><stop offset="1" stop-color="#8f9ba8"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#5cc6ff"/><stop offset=".65" stop-color="#1572d8"/><stop offset=".66" stop-color="#58c32a"/><stop offset="1" stop-color="#2b8a12"/></linearGradient>
+<radialGradient id="orb" cx=".5" cy=".35" r=".65">
+  <stop offset="0" stop-color="#c9ffd0"/><stop offset=".45" stop-color="#2fc6a0"/><stop offset="1" stop-color="#065a6e"/></radialGradient>
+<linearGradient id="task" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#2b5a8c" stop-opacity=".55"/><stop offset=".5" stop-color="#0f2a4a" stop-opacity=".7"/><stop offset="1" stop-color="#06162b" stop-opacity=".8"/></linearGradient>
+<linearGradient id="note" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff9c4"/><stop offset="1" stop-color="#ffe46b"/></linearGradient>
+<linearGradient id="okBtn" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#eaf6fd"/><stop offset=".45" stop-color="#d9f0fc"/><stop offset=".5" stop-color="#bee6fd"/><stop offset="1" stop-color="#a7d9f5"/></linearGradient>
+<filter id="cloud" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="frost" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="11"/></filter>
+<filter id="lbl" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="1" stdDeviation="1.4" flood-color="#002" flood-opacity=".9"/></filter>
+<filter id="drop" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="3" dy="6" stdDeviation="5" flood-color="#00203f" flood-opacity=".45"/></filter>
+<filter id="glow" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs><linearGradient id="slinkedin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fc4ff"/><stop offset="1" stop-color="#0a66c2"/></linearGradient><g filter="url(#drop)"><rect x="4" y="4" width="218" height="34" rx="17.0" fill="url(#slinkedin)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><rect x="8" y="6" width="210" height="15.3" rx="7.48" fill="url(#gloss)"/><rect x="18" y="9" width="24" height="24" rx="5" fill="#fff"/><text x="30.0" y="26.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0a66c2">in</text><text x="52" y="26.04" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" filter="url(#lbl)">connect on LinkedIn</text></g></svg>

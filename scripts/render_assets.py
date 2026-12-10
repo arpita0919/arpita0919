@@ -688,6 +688,34 @@ write("footer.svg", panel(W, H, 64, "".join(inner), nbub=6,
                           avoid=[(30, 40, 380, 250), (500, 15, 800, 240), (150, 262, 690, 310)]))
 
 
+
+# ================================================================== SOCIAL PILLS
+# One small transparent SVG per link: an image can't hold links, so each pill is its own <a>.
+def social_pill(sc):
+    fs, h, badge = 14, 34, sc.get("badge", "")
+    bw = 24 if badge else 0
+    tw = round(len(sc["text"]) * fs * .6)
+    w = 24 + bw + (10 if badge else 0) + tw
+    x = y = 4
+    c1, c2 = sc.get("colors", ["#7fd0ff", "#1b6fd6"])
+    uid = "s" + slugify(sc["slug"])
+    body = (f'<linearGradient id="{uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>'
+            f'<g filter="url(#drop)"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{h/2}" fill="url(#{uid})" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/>'
+            f'<rect x="{x+4}" y="{y+2}" width="{w-8}" height="{h*.45}" rx="{h*.22}" fill="url(#gloss)"/>')
+    tx = x + 14
+    if badge:
+        body += (f'<rect x="{tx}" y="{y+5}" width="{bw}" height="{bw}" rx="5" fill="#fff"/>'
+                 f'<text x="{tx+bw/2}" y="{y+5+bw/2+5}" text-anchor="middle" font-family="{UI}" font-size="14" font-weight="700" fill="{c2}">{esc(badge)}</text>')
+        tx += bw + 10
+    body += (f'<text x="{tx}" y="{y+h/2+fs*.36}" font-family="{UI}" font-size="{fs}" font-weight="600" fill="#fff" filter="url(#lbl)">{esc(sc["text"])}</text></g>')
+    return svg(w + 20, h + 20, body)
+
+
+SOCIALS = CFG.get("socials", [])
+for sc in SOCIALS:
+    write(f'social-{slugify(sc["slug"])}.svg', social_pill(sc))
+
+
 # ================================================================== README.md + cleanup
 def _tile(m, prefix, width):
     alt = f'{m["name"]} · {m["desc"]} · {m["tech"]}'.replace('"', "'")
@@ -712,6 +740,7 @@ skill_alt = ", ".join(s[1].split(" — ")[0] for s in CFG["skills"]).replace('"'
 readme += [f'<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: {act_alt}"/>', '',
            f'<img src="assets/aero/skills.svg" width="100%" alt="Installed skills: {skill_alt}"/>', '',
            f'<a href="https://github.com/{USER}"><img src="assets/aero/footer.svg" width="100%" alt="thanks for stopping by :) · reach out at github.com/{USER} · made by arpita"/></a>', '',
+           *([" ".join(f'<a href="{sc["url"]}"><img src="assets/aero/social-{slugify(sc["slug"])}.svg" alt="{esc(sc["text"])}"/></a>' for sc in SOCIALS), ''] if SOCIALS else []),
            '<sub>✦ you are visitor no. ✦</sub><br/>',
            f'<img src="https://komarev.com/ghpvc/?username={USER}&label=visitors&color=1fa9d8&style=for-the-badge" alt="visitor counter"/>', '',
            '</div>', '']
