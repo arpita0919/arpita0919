@@ -143,6 +143,11 @@
     ],
     "vibe-sync": [
       {
+        "date": "2026-12-11T08:40:02Z",
+        "message": "v0.2.0: Windows and Linux support",
+        "sha": "7da43bf"
+      },
+      {
         "date": "2026-12-11T04:43:03Z",
         "message": "v0.2.0: Windows and Linux support",
         "sha": "0a1449a"
@@ -296,7 +301,7 @@
         "JavaScript"
       ],
       "name": "vibe-sync",
-      "pushed_at": "2026-12-11T04:43:07Z"
+      "pushed_at": "2026-12-11T08:40:06Z"
     }
   ],
   "username": "arpita0919"
