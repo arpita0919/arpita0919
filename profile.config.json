@@ -3,8 +3,8 @@
   "exclude_repos": ["starcrossssed"],
   "coursework": ["iwt_project", "SPC", "FCS"],
   "hidden": ["iwt_project", "FCS", "SPC"],
-  "featured_count": 3,
-  "pinned": ["attendancecalculator", "vibe-sync"],
+  "featured_count": 6,
+  "pinned": ["attendancecalculator", "vibe-sync", "Mindcache", "star-crossed"],
   "repos": {
     "attendancecalculator": {
       "name": "Aero Attendance",
@@ -26,7 +26,7 @@
       "live": "https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync"
     },
     "albumfinderitune-project": {
-      "name": "Album Finder",
+      "name": "Albify",
       "desc": "3D disc archive · iTunes search",
       "tech": "React · Three.js",
       "colors": ["#8ff0ff", "#0f8fc4"]
@@ -90,7 +90,7 @@
     "★ peek at my projects below ★"
   ],
   "skills": [
-    ["3D", "React + Three.js — Album Finder's disc shelf", "#8ff0ff", "#0f8fc4", 0.7],
+    ["3D", "React + Three.js — Albify's 3D disc shelf", "#8ff0ff", "#0f8fc4", 0.7],
     ["N", "Next.js + Socket.io — real-time game rooms", "#8a9bb0", "#1d2836", 0.6],
     ["TS", "TypeScript — star-crossed, fully typed", "#8fd0ff", "#1e6fd0", 0.6],
     ["JS", "JavaScript — making pages do things", "#fff07a", "#d9a400", 0.7],
