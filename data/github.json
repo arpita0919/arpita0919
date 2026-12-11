@@ -143,6 +143,11 @@
     ],
     "vibe-sync": [
       {
+        "date": "2026-12-11T04:43:03Z",
+        "message": "v0.2.0: Windows and Linux support",
+        "sha": "0a1449a"
+      },
+      {
         "date": "2026-12-10T05:13:17Z",
         "message": "v0.1.1: fix colour reset",
         "sha": "d4c1279"
@@ -291,7 +296,7 @@
         "JavaScript"
       ],
       "name": "vibe-sync",
-      "pushed_at": "2026-12-10T05:13:42Z"
+      "pushed_at": "2026-12-11T04:43:07Z"
     }
   ],
   "username": "arpita0919"

@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Aero Attendance](https://attendancecalculator-six.vercel.app) · [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [star-crossed](https://starcrossssed.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 10 star-crossed: Remove claude.md; Dec 10 Aero Attendance: Attendance Planner: Next.js app with Frutiger Aero UI; Dec 10 Vibe Sync: v0.1.1: fix colour reset; Dec 10 Vibe Sync: v0.1.1: fix reset; Dec 9 Vibe Sync: Set marketplace publisher and repository URL; Dec 9 Vibe Sync: Prepare v0.1.0 release"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 11 Vibe Sync: v0.2.0: Windows and Linux support; Dec 10 star-crossed: Remove claude.md; Dec 10 Aero Attendance: Attendance Planner: Next.js app with Frutiger Aero UI; Dec 10 Vibe Sync: v0.1.1: fix colour reset; Dec 10 Vibe Sync: v0.1.1: fix reset; Dec 9 Vibe Sync: Set marketplace publisher and repository URL"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js + Socket.io, TypeScript, JavaScript, HTML / CSS, C"/>
 
