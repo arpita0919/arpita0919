@@ -3,8 +3,8 @@
   "exclude_repos": ["starcrossssed"],
   "coursework": ["iwt_project", "SPC", "FCS"],
   "hidden": ["iwt_project", "FCS", "SPC"],
-  "featured_count": 6,
-  "pinned": ["attendancecalculator", "vibe-sync", "Mindcache", "star-crossed"],
+  "featured_count": 3,
+  "pinned": ["vibe-sync", "albumfinderitune-project", "attendancecalculator"],
   "repos": {
     "attendancecalculator": {
       "name": "Aero Attendance",
