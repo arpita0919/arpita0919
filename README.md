@@ -12,7 +12,7 @@
 
 <img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 11 Albify: Rename project to Albify; Dec 11 Vibe Sync: v0.2.0: Windows and Linux support; Dec 10 star-crossed: Remove claude.md; Dec 10 Aero Attendance: Attendance Planner: Next.js app with Frutiger Aero UI; Dec 10 Vibe Sync: v0.1.1: fix colour reset; Dec 10 Vibe Sync: v0.1.1: fix reset"/>
 
-<img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js + Socket.io, TypeScript, JavaScript, HTML / CSS, C"/>
+<img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 
 <a href="https://github.com/arpita0919"><img src="assets/aero/footer.svg" width="100%" alt="thanks for stopping by :) · reach out at github.com/arpita0919 · made by arpita"/></a>
 

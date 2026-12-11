@@ -91,8 +91,8 @@
   ],
   "skills": [
     ["3D", "React + Three.js — Albify's 3D disc shelf", "#8ff0ff", "#0f8fc4", 0.7],
-    ["N", "Next.js + Socket.io — real-time game rooms", "#8a9bb0", "#1d2836", 0.6],
-    ["TS", "TypeScript — star-crossed, fully typed", "#8fd0ff", "#1e6fd0", 0.6],
+    ["N", "Next.js — Aero Attendance & real-time games", "#8a9bb0", "#1d2836", 0.6],
+    ["TS", "TypeScript — Vibe Sync, a VS Code extension", "#8fd0ff", "#1e6fd0", 0.6],
     ["JS", "JavaScript — making pages do things", "#fff07a", "#d9a400", 0.7],
     ["</>", "HTML / CSS — Mind Cache & practicals", "#ffb37a", "#e3561c", 0.8],
     ["C", "C — SPC practicals, pointers & patience", "#9fb7ff", "#2e4fc9", 0.55]
