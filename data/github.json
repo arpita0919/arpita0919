@@ -80,6 +80,11 @@
     ],
     "albumfinderitune-project": [
       {
+        "date": "2026-12-11T10:02:48Z",
+        "message": "Rename project to Albify",
+        "sha": "c90edce"
+      },
+      {
         "date": "2026-12-07T09:57:09Z",
         "message": "Share an animated album-cover backdrop across shelf and release views",
         "sha": "35eee5c"
@@ -197,7 +202,7 @@
         "HTML"
       ],
       "name": "albumfinderitune-project",
-      "pushed_at": "2026-12-07T18:02:21Z"
+      "pushed_at": "2026-12-11T10:03:36Z"
     },
     {
       "created_at": "2026-12-08T18:11:23Z",
