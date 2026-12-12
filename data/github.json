@@ -107,6 +107,16 @@
     ],
     "attendancecalculator": [
       {
+        "date": "2026-12-12T16:48:47Z",
+        "message": "Merge pull request #1 from arpita0919/feature/on-device-ocr",
+        "sha": "7135fb2"
+      },
+      {
+        "date": "2026-12-12T16:42:24Z",
+        "message": "On-device OCR for timetable and ERP uploads; drop Anthropic API",
+        "sha": "596d64e"
+      },
+      {
         "date": "2026-12-10T14:18:53Z",
         "message": "Ignore .vercel folder",
         "sha": "5b62ba8"
@@ -231,7 +241,7 @@
         "JavaScript"
       ],
       "name": "attendancecalculator",
-      "pushed_at": "2026-12-10T14:18:55Z"
+      "pushed_at": "2026-12-12T16:48:47Z"
     },
     {
       "created_at": "2026-12-07T09:02:27Z",
