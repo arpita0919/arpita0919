@@ -107,6 +107,16 @@
     ],
     "attendancecalculator": [
       {
+        "date": "2026-12-12T16:50:08Z",
+        "message": "README: document the remaining lib modules in the layout table",
+        "sha": "f5886ba"
+      },
+      {
+        "date": "2026-12-12T16:50:01Z",
+        "message": "README: fix reference folder path in the artwork section",
+        "sha": "1c41d2c"
+      },
+      {
         "date": "2026-12-12T16:48:47Z",
         "message": "Merge pull request #1 from arpita0919/feature/on-device-ocr",
         "sha": "7135fb2"
@@ -241,7 +251,7 @@
         "JavaScript"
       ],
       "name": "attendancecalculator",
-      "pushed_at": "2026-12-12T16:48:47Z"
+      "pushed_at": "2026-12-12T16:50:10Z"
     },
     {
       "created_at": "2026-12-07T09:02:27Z",
