@@ -107,6 +107,21 @@
     ],
     "attendancecalculator": [
       {
+        "date": "2026-12-12T16:52:14Z",
+        "message": "README: add live demo link and Node requirement",
+        "sha": "7d9e7d9"
+      },
+      {
+        "date": "2026-12-12T16:52:14Z",
+        "message": "Declare Node >= 20.9 in engines (required by Next.js 16)",
+        "sha": "7d7a9d4"
+      },
+      {
+        "date": "2026-12-12T16:51:33Z",
+        "message": "Bump version to 0.2.0 for on-device OCR",
+        "sha": "4c42ccd"
+      },
+      {
         "date": "2026-12-12T16:50:08Z",
         "message": "README: document the remaining lib modules in the layout table",
         "sha": "f5886ba"
@@ -251,7 +266,7 @@
         "JavaScript"
       ],
       "name": "attendancecalculator",
-      "pushed_at": "2026-12-12T16:50:10Z"
+      "pushed_at": "2026-12-12T16:52:20Z"
     },
     {
       "created_at": "2026-12-07T09:02:27Z",

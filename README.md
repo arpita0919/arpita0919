@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Albify](https://album-finder-wine.vercel.app) · [Aero Attendance](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 12 Aero Attendance: README: document the remaining lib modules in the layout table; Dec 12 Aero Attendance: README: fix reference folder path in the artwork section; Dec 12 Aero Attendance: On-device OCR for timetable and ERP uploads; drop Anthropic A…; Dec 11 Albify: Rename project to Albify; Dec 11 Vibe Sync: v0.2.0: Windows and Linux support; Dec 10 star-crossed: Remove claude.md"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 12 Aero Attendance: README: add live demo link and Node requirement; Dec 12 Aero Attendance: Declare Node >= 20.9 in engines (required by Next.js 16); Dec 12 Aero Attendance: Bump version to 0.2.0 for on-device OCR; Dec 12 Aero Attendance: README: document the remaining lib modules in the layout table; Dec 12 Aero Attendance: README: fix reference folder path in the artwork section; Dec 12 Aero Attendance: On-device OCR for timetable and ERP uploads; drop Anthropic A…"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 
