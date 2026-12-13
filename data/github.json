@@ -107,6 +107,16 @@
     ],
     "attendancecalculator": [
       {
+        "date": "2026-12-13T15:11:21Z",
+        "message": "Keep sample data apart from real data; handle dropped and deleted subjects",
+        "sha": "12a0214"
+      },
+      {
+        "date": "2026-12-13T15:11:06Z",
+        "message": "Remove the pixel mouse love bubble and the eco-island orb",
+        "sha": "4f7269f"
+      },
+      {
         "date": "2026-12-12T16:52:14Z",
         "message": "README: add live demo link and Node requirement",
         "sha": "7d9e7d9"
@@ -145,11 +155,6 @@
         "date": "2026-12-10T14:18:53Z",
         "message": "Ignore .vercel folder",
         "sha": "5b62ba8"
-      },
-      {
-        "date": "2026-12-10T13:54:22Z",
-        "message": "Attendance Planner: Next.js app with Frutiger Aero UI",
-        "sha": "e83566b"
       }
     ],
     "iwt_project": [
@@ -266,7 +271,7 @@
         "JavaScript"
       ],
       "name": "attendancecalculator",
-      "pushed_at": "2026-12-12T16:52:20Z"
+      "pushed_at": "2026-12-13T15:15:51Z"
     },
     {
       "created_at": "2026-12-07T09:02:27Z",
