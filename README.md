@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Albify](https://album-finder-wine.vercel.app) · [Aero Attendance](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 13 Aero Attendance: Rebuild retro window chrome as real HTML/CSS instead of blurr…; Dec 13 Aero Attendance: Keep sample data apart from real data; handle dropped and del…; Dec 13 Aero Attendance: Remove the pixel mouse love bubble and the eco-island orb; Dec 12 Aero Attendance: README: add live demo link and Node requirement; Dec 12 Aero Attendance: Declare Node >= 20.9 in engines (required by Next.js 16); Dec 12 Aero Attendance: Bump version to 0.2.0 for on-device OCR"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 13 Aero Attendance: Delete 23 unused sticker images; Dec 13 Aero Attendance: Ask 'Are you sure?' before a scan replaces your timetable; Dec 13 Aero Attendance: Add tests for the drifted-sample cleanup rule (Web Technologi…; Dec 13 Aero Attendance: Strip ERP course codes from subject names; show the code as a…; Dec 13 Aero Attendance: Show 'No classes yet' for subjects with 0/0 lectures; Dec 13 Aero Attendance: Rebuild retro window chrome as real HTML/CSS instead of blurr…"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 

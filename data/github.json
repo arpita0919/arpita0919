@@ -107,6 +107,31 @@
     ],
     "attendancecalculator": [
       {
+        "date": "2026-12-13T16:02:56Z",
+        "message": "Delete 23 unused sticker images",
+        "sha": "db69352"
+      },
+      {
+        "date": "2026-12-13T15:59:55Z",
+        "message": "Ask \"Are you sure?\" before a scan replaces your timetable",
+        "sha": "c2e3243"
+      },
+      {
+        "date": "2026-12-13T15:56:23Z",
+        "message": "Add tests for the drifted-sample cleanup rule (Web Technologies Lab fix)",
+        "sha": "95e040a"
+      },
+      {
+        "date": "2026-12-13T15:53:35Z",
+        "message": "Strip ERP course codes from subject names; show the code as a label",
+        "sha": "08b16b8"
+      },
+      {
+        "date": "2026-12-13T15:48:11Z",
+        "message": "Show \"No classes yet\" for subjects with 0/0 lectures",
+        "sha": "6fb134c"
+      },
+      {
         "date": "2026-12-13T15:37:32Z",
         "message": "Rebuild retro window chrome as real HTML/CSS instead of blurry bitmaps",
         "sha": "bb7af42"
@@ -130,31 +155,6 @@
         "date": "2026-12-12T16:52:14Z",
         "message": "Declare Node >= 20.9 in engines (required by Next.js 16)",
         "sha": "7d7a9d4"
-      },
-      {
-        "date": "2026-12-12T16:51:33Z",
-        "message": "Bump version to 0.2.0 for on-device OCR",
-        "sha": "4c42ccd"
-      },
-      {
-        "date": "2026-12-12T16:50:08Z",
-        "message": "README: document the remaining lib modules in the layout table",
-        "sha": "f5886ba"
-      },
-      {
-        "date": "2026-12-12T16:50:01Z",
-        "message": "README: fix reference folder path in the artwork section",
-        "sha": "1c41d2c"
-      },
-      {
-        "date": "2026-12-12T16:48:47Z",
-        "message": "Merge pull request #1 from arpita0919/feature/on-device-ocr",
-        "sha": "7135fb2"
-      },
-      {
-        "date": "2026-12-12T16:42:24Z",
-        "message": "On-device OCR for timetable and ERP uploads; drop Anthropic API",
-        "sha": "596d64e"
       }
     ],
     "iwt_project": [
@@ -271,7 +271,7 @@
         "JavaScript"
       ],
       "name": "attendancecalculator",
-      "pushed_at": "2026-12-13T15:38:58Z"
+      "pushed_at": "2026-12-13T16:02:59Z"
     },
     {
       "created_at": "2026-12-07T09:02:27Z",
