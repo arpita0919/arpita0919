@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Albify](https://album-finder-wine.vercel.app) · [Aero Attendance](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 13 Aero Attendance: Delete 23 unused sticker images; Dec 13 Aero Attendance: Ask 'Are you sure?' before a scan replaces your timetable; Dec 13 Aero Attendance: Add tests for the drifted-sample cleanup rule (Web Technologi…; Dec 13 Aero Attendance: Strip ERP course codes from subject names; show the code as a…; Dec 13 Aero Attendance: Show 'No classes yet' for subjects with 0/0 lectures; Dec 13 Aero Attendance: Rebuild retro window chrome as real HTML/CSS instead of blurr…"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 14 Aero Attendance: Add a night mode with a sun/moon toggle in the taskbar tray; Dec 13 Aero Attendance: Delete 23 unused sticker images; Dec 13 Aero Attendance: Ask 'Are you sure?' before a scan replaces your timetable; Dec 13 Aero Attendance: Add tests for the drifted-sample cleanup rule (Web Technologi…; Dec 13 Aero Attendance: Strip ERP course codes from subject names; show the code as a…; Dec 13 Aero Attendance: Show 'No classes yet' for subjects with 0/0 lectures"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 
