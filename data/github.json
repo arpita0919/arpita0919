@@ -107,6 +107,46 @@
     ],
     "attendancecalculator": [
       {
+        "date": "2026-12-14T16:42:12Z",
+        "message": "Add day and night Dashboard screenshots to the README",
+        "sha": "76a2924"
+      },
+      {
+        "date": "2026-12-14T16:39:07Z",
+        "message": "Stop all motion when the device asks to reduce it",
+        "sha": "f11922a"
+      },
+      {
+        "date": "2026-12-14T16:37:37Z",
+        "message": "Back up the streak too, confirm before restoring, and surface backups",
+        "sha": "ca93900"
+      },
+      {
+        "date": "2026-12-14T16:32:00Z",
+        "message": "Add an Undo toast after tapping Present or Absent",
+        "sha": "6368b1c"
+      },
+      {
+        "date": "2026-12-14T16:28:55Z",
+        "message": "Make the greyed-out Shuffle and Rep labels readable at night",
+        "sha": "bab54f2"
+      },
+      {
+        "date": "2026-12-14T16:27:16Z",
+        "message": "Give timetable chips deeper night-mode colours",
+        "sha": "917e2b7"
+      },
+      {
+        "date": "2026-12-14T16:23:34Z",
+        "message": "Dim the Winamp visualiser screen in night mode",
+        "sha": "c842692"
+      },
+      {
+        "date": "2026-12-14T16:15:50Z",
+        "message": "Make the phone's browser bar follow the day/night toggle",
+        "sha": "0b1d5e2"
+      },
+      {
         "date": "2026-12-14T04:45:48Z",
         "message": "Add a night mode with a sun/moon toggle in the taskbar tray",
         "sha": "41dc823"
@@ -115,46 +155,6 @@
         "date": "2026-12-13T16:02:56Z",
         "message": "Delete 23 unused sticker images",
         "sha": "db69352"
-      },
-      {
-        "date": "2026-12-13T15:59:55Z",
-        "message": "Ask \"Are you sure?\" before a scan replaces your timetable",
-        "sha": "c2e3243"
-      },
-      {
-        "date": "2026-12-13T15:56:23Z",
-        "message": "Add tests for the drifted-sample cleanup rule (Web Technologies Lab fix)",
-        "sha": "95e040a"
-      },
-      {
-        "date": "2026-12-13T15:53:35Z",
-        "message": "Strip ERP course codes from subject names; show the code as a label",
-        "sha": "08b16b8"
-      },
-      {
-        "date": "2026-12-13T15:48:11Z",
-        "message": "Show \"No classes yet\" for subjects with 0/0 lectures",
-        "sha": "6fb134c"
-      },
-      {
-        "date": "2026-12-13T15:37:32Z",
-        "message": "Rebuild retro window chrome as real HTML/CSS instead of blurry bitmaps",
-        "sha": "bb7af42"
-      },
-      {
-        "date": "2026-12-13T15:11:21Z",
-        "message": "Keep sample data apart from real data; handle dropped and deleted subjects",
-        "sha": "12a0214"
-      },
-      {
-        "date": "2026-12-13T15:11:06Z",
-        "message": "Remove the pixel mouse love bubble and the eco-island orb",
-        "sha": "4f7269f"
-      },
-      {
-        "date": "2026-12-12T16:52:14Z",
-        "message": "README: add live demo link and Node requirement",
-        "sha": "7d9e7d9"
       }
     ],
     "iwt_project": [
@@ -271,7 +271,7 @@
         "JavaScript"
       ],
       "name": "attendancecalculator",
-      "pushed_at": "2026-12-14T05:55:32Z"
+      "pushed_at": "2026-12-14T16:43:45Z"
     },
     {
       "created_at": "2026-12-07T09:02:27Z",
