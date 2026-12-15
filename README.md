@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Albify](https://album-finder-wine.vercel.app) · [Aero Attendance](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 15 Albify: Set version 1.0.0 and a description in package.json; Dec 15 Albify: Add a meta description for search and link previews; Dec 15 Albify: Replace the Vite template README with one for Albify; Dec 15 Vibe Sync: Leave compiled tests out of the published extension; Dec 15 Vibe Sync: Remove the Yeoman quickstart doc left from the extension temp…; Dec 15 Vibe Sync · Mind Cache: Stop tracking .DS_Store and ignore it"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 15 star-crossed · Mind C…: Add a README; Dec 15 Albify: README: describe what art.js actually covers; Dec 15 Albify: Set version 1.0.0 and a description in package.json; Dec 15 Albify: Add a meta description for search and link previews; Dec 15 Albify: Replace the Vite template README with one for Albify; Dec 15 Vibe Sync: Leave compiled tests out of the published extension"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 
