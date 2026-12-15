@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Albify](https://album-finder-wine.vercel.app) · [Aero Attendance](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 14 Aero Attendance: Add day and night Dashboard screenshots to the README; Dec 14 Aero Attendance: Stop all motion when the device asks to reduce it; Dec 14 Aero Attendance: Back up the streak too, confirm before restoring, and surface…; Dec 14 Aero Attendance: Add an Undo toast after tapping Present or Absent; Dec 14 Aero Attendance: Make the greyed-out Shuffle and Rep labels readable at night; Dec 14 Aero Attendance: Give timetable chips deeper night-mode colours"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 15 Albify: Set version 1.0.0 and a description in package.json; Dec 15 Albify: Add a meta description for search and link previews; Dec 15 Albify: Replace the Vite template README with one for Albify; Dec 15 Vibe Sync: Leave compiled tests out of the published extension; Dec 15 Vibe Sync: Remove the Yeoman quickstart doc left from the extension temp…; Dec 15 Vibe Sync · Mind Cache: Stop tracking .DS_Store and ignore it"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 
