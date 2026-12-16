@@ -56,6 +56,11 @@
     ],
     "Mindcache": [
       {
+        "date": "2026-12-16T16:23:15Z",
+        "message": "Move the project PDF from 'Pictures.md/' to docs/ and link it",
+        "sha": "0919d84"
+      },
+      {
         "date": "2026-12-15T13:58:52Z",
         "message": "Add a README",
         "sha": "cc18cb0"
@@ -83,6 +88,26 @@
     ],
     "SPC": [
       {
+        "date": "2026-12-16T16:21:23Z",
+        "message": "Add a README listing all 18 experiments and how to compile them",
+        "sha": "2fb17a9"
+      },
+      {
+        "date": "2026-12-16T16:21:16Z",
+        "message": "Ignore compiled binaries and editor clutter",
+        "sha": "6b8b594"
+      },
+      {
+        "date": "2026-12-16T16:20:57Z",
+        "message": "Practical11: validate n before summing",
+        "sha": "0283d33"
+      },
+      {
+        "date": "2026-12-16T16:20:49Z",
+        "message": "Practical12: stop reporting negative numbers as Armstrong numbers",
+        "sha": "2495029"
+      },
+      {
         "date": "2026-12-03T04:30:50Z",
         "message": "Add practicals as separate files",
         "sha": "c9b20aa"
@@ -94,6 +119,11 @@
       }
     ],
     "albumfinderitune-project": [
+      {
+        "date": "2026-12-16T16:23:00Z",
+        "message": "Move design references out of the 'references:' folder",
+        "sha": "9d7d481"
+      },
       {
         "date": "2026-12-15T14:00:20Z",
         "message": "README: describe what art.js actually covers",
@@ -194,6 +224,26 @@
     ],
     "iwt_project": [
       {
+        "date": "2026-12-16T16:22:47Z",
+        "message": "Add a README indexing all 24 practicals",
+        "sha": "c1a046c"
+      },
+      {
+        "date": "2026-12-16T16:22:21Z",
+        "message": "Add about.html so the fixed practical 20 page has a working link",
+        "sha": "506d486"
+      },
+      {
+        "date": "2026-12-16T16:22:12Z",
+        "message": "Add the favicon.png that practical 8 links to",
+        "sha": "d134756"
+      },
+      {
+        "date": "2026-12-16T16:22:12Z",
+        "message": "Add the Tech Fest poster images the practicals point to",
+        "sha": "ff7b9b8"
+      },
+      {
         "date": "2026-12-08T04:16:49Z",
         "message": "Add IWT practical file",
         "sha": "3eba7ae"
@@ -292,7 +342,7 @@
         "HTML"
       ],
       "name": "albumfinderitune-project",
-      "pushed_at": "2026-12-15T14:00:22Z"
+      "pushed_at": "2026-12-16T16:23:48Z"
     },
     {
       "created_at": "2026-12-08T18:11:23Z",
@@ -344,7 +394,7 @@
         "CSS"
       ],
       "name": "iwt_project",
-      "pushed_at": "2026-12-08T04:16:57Z"
+      "pushed_at": "2026-12-16T16:23:44Z"
     },
     {
       "created_at": "2026-12-03T04:59:53Z",
@@ -357,7 +407,7 @@
         "CSS"
       ],
       "name": "Mindcache",
-      "pushed_at": "2026-12-15T13:58:57Z"
+      "pushed_at": "2026-12-16T16:23:51Z"
     },
     {
       "created_at": "2026-12-03T04:17:31Z",
@@ -369,7 +419,7 @@
         "C"
       ],
       "name": "SPC",
-      "pushed_at": "2026-12-03T04:30:52Z"
+      "pushed_at": "2026-12-16T16:23:41Z"
     },
     {
       "created_at": "2026-12-01T07:44:58Z",
