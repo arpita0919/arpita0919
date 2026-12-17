@@ -56,6 +56,16 @@
     ],
     "Mindcache": [
       {
+        "date": "2026-12-17T15:04:12Z",
+        "message": "Merge pull request #1 from arpita0919/claude/daily-2026-12-17",
+        "sha": "fa2ded1"
+      },
+      {
+        "date": "2026-12-17T15:03:22Z",
+        "message": "Add a skip-to-content link on every page",
+        "sha": "27aee30"
+      },
+      {
         "date": "2026-12-16T16:23:15Z",
         "message": "Move the project PDF from 'Pictures.md/' to docs/ and link it",
         "sha": "0919d84"
@@ -120,6 +130,16 @@
     ],
     "albumfinderitune-project": [
       {
+        "date": "2026-12-17T14:54:01Z",
+        "message": "Merge pull request #1 from arpita0919/claude/daily-2026-12-17",
+        "sha": "9675fb5"
+      },
+      {
+        "date": "2026-12-17T13:18:01Z",
+        "message": "Make hidden release page inert so its controls can't be focused",
+        "sha": "1ec3664"
+      },
+      {
         "date": "2026-12-16T16:23:00Z",
         "message": "Move design references out of the 'references:' folder",
         "sha": "9d7d481"
@@ -158,16 +178,6 @@
         "date": "2026-12-06T17:43:09Z",
         "message": "Add dark mode with theme toggle and blurred cover backdrop",
         "sha": "f437ecd"
-      },
-      {
-        "date": "2026-12-06T17:43:09Z",
-        "message": "Ignore Vercel project link directory",
-        "sha": "7c578f4"
-      },
-      {
-        "date": "2026-12-06T17:43:09Z",
-        "message": "Build 3D Album Finder with iTunes search and disc-dive transition",
-        "sha": "e1d8276"
       }
     ],
     "attendancecalculator": [
@@ -261,6 +271,16 @@
     ],
     "star-crossed": [
       {
+        "date": "2026-12-17T15:06:06Z",
+        "message": "Merge pull request #1 from arpita0919/claude/daily-2026-12-17",
+        "sha": "fe8722f"
+      },
+      {
+        "date": "2026-12-17T15:05:28Z",
+        "message": "Fix contradictory accessible names on sound toggles",
+        "sha": "38bb13c"
+      },
+      {
         "date": "2026-12-15T14:00:37Z",
         "message": "Add a README",
         "sha": "ea314bf"
@@ -342,7 +362,7 @@
         "HTML"
       ],
       "name": "albumfinderitune-project",
-      "pushed_at": "2026-12-16T16:23:48Z"
+      "pushed_at": "2026-12-17T14:54:01Z"
     },
     {
       "created_at": "2026-12-08T18:11:23Z",
@@ -407,7 +427,7 @@
         "CSS"
       ],
       "name": "Mindcache",
-      "pushed_at": "2026-12-16T16:23:51Z"
+      "pushed_at": "2026-12-17T15:04:13Z"
     },
     {
       "created_at": "2026-12-03T04:17:31Z",
@@ -433,7 +453,7 @@
         "CSS"
       ],
       "name": "star-crossed",
-      "pushed_at": "2026-12-15T14:00:39Z"
+      "pushed_at": "2026-12-17T15:06:06Z"
     },
     {
       "created_at": "2026-12-09T16:04:58Z",

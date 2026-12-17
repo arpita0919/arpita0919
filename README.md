@@ -10,7 +10,7 @@
 
 <sub>▶ **live demos:** [Vibe Sync](https://marketplace.visualstudio.com/items?itemName=Arpita777.vibe-sync) · [Albify](https://album-finder-wine.vercel.app) · [Aero Attendance](https://attendancecalculator-six.vercel.app) &nbsp;|&nbsp; [all repositories →](https://github.com/arpita0919?tab=repositories)</sub>
 
-<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 16 Mind Cache: Move the project PDF from 'Pictures.md/' to docs/ and link it; Dec 16 Albify: Move design references out of the 'references:' folder; Dec 16 iwt_project: Add a README indexing all 24 practicals; Dec 16 SPC: Add a README listing all 18 experiments and how to compile th…; Dec 15 star-crossed · Mind C…: Add a README; Dec 15 Albify: README: describe what art.js actually covers"/>
+<img src="assets/aero/activity.svg" width="100%" alt="Recent activity: Dec 17 star-crossed: Fix contradictory accessible names on sound toggles; Dec 17 Mind Cache: Add a skip-to-content link on every page; Dec 17 Albify: Make hidden release page inert so its controls can't be focus…; Dec 16 Mind Cache: Move the project PDF from 'Pictures.md/' to docs/ and link it; Dec 16 Albify: Move design references out of the 'references:' folder; Dec 16 iwt_project: Add a README indexing all 24 practicals"/>
 
 <img src="assets/aero/skills.svg" width="100%" alt="Installed skills: React + Three.js, Next.js, TypeScript, JavaScript, HTML / CSS, C"/>
 
